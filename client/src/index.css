@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  background-image: linear-gradient(
+      to bottom,
+      rgba(22, 33, 62, 0.02) 1px,
+      transparent 1px
+    );
+  background-size: 100% 2.25rem;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #16213e33 transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #d98e04;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.ticket-row {
+  border-left-width: 4px;
+}
